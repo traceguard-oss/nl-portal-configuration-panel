@@ -11,4 +11,6 @@ EXPOSE 8080
 
 LABEL org.opencontainers.image.description="NL Portal Configuration Panel Backend."
 
+RUN adduser --disabled-password --uid 10001 appuser
+USER appuser
 ENTRYPOINT ["java", "-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:8000", "-jar", "/opt/app.jar"]
