@@ -16,4 +16,5 @@ EXPOSE 8080
 
 LABEL org.opencontainers.image.description="NL Portal Configuration Panel Frontend."
 
+USER nginx
 CMD ["nginx", "-g", "daemon off;"]
